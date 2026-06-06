@@ -3,6 +3,8 @@
 
 Professional, extensible full-stack Learning Platform for managing courses, sessions, enrollments, payments, resources and analytics.
 
+<img width="1294" height="597" alt="Screenshot 2026-06-06 230227" src="https://github.com/user-attachments/assets/d0d504ab-caec-4a31-93a1-937604d074ed" />
+
 ## Overview
 
 This project is a full-stack Learning Platform implemented as a monorepo with a Node/Express backend and a Vite + React frontend. It provides role-based user management, course and session management, enrollments, payments, file uploads and basic analytics.
